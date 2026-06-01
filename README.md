@@ -219,7 +219,8 @@ VALUES ('testuser', MD5('password123'), 'JBSWY3DPEBLW64TMMQ======');
 - [MySQL C API](https://dev.mysql.com/doc/c-api/8.0/en/)
 
 ## Author
-Computer Networks Semester 3 Project
+Nisha T
+Computer Networks Sem-3 Project
 
 ## License
 Educational Use Only
